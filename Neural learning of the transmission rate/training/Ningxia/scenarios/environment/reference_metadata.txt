@@ -1,0 +1,4 @@
+Province: ningxia
+Reference source: inverse monthly case matching from local cases only
+Nodes per month: 33
+Maximum case error: 2.14939177567e-11

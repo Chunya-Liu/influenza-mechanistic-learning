@@ -1,0 +1,4 @@
+Province: gansu
+Reference source: inverse monthly case matching from local cases only
+Nodes per month: 33
+Maximum case error: 1.81444193004e-10

@@ -1,0 +1,4 @@
+Province: guangdong
+Reference source: inverse monthly case matching from local cases only
+Nodes per month: 33
+Maximum case error: 9.67702362686e-09

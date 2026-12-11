@@ -1,0 +1,11 @@
+Province: fujian
+Reference source: existing province-specific inverse monthly beta baseline
+SIRS reference trajectory uses each stored interval beta, original N/gamma/omega and S0=N-I0,R0=0
+No transplantation of Gansu beta or reference states
+Reference weights S*I/N, no state floor
+Quadrature nodes per month: 33
+Maximum denominator relative error: 3.169335448e-06
+Maximum case reproduction error: 6.39101926936e-09
+Maximum endpoint state reproduction error: 8.94069671631e-08
+Maximum weighted beta reproduction error: 4.4408920985e-16
+This script does not optimize or train a neural network.
